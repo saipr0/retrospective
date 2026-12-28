@@ -1,0 +1,18 @@
+#!/bin/bash
+box=(
+  --ro-bind / /
+  --dev /dev
+  --proc /proc
+  --tmpfs /run
+  --tmpfs /tmp
+  --bind home ~
+  --bind . $PWD
+  --bind-try ~/.agents ~/.agents
+  --bind-try ~/.pi ~/.pi
+  --bind-try ~/.config/opencode ~/.config/opencode
+  --unsetenv DISPLAY
+  --unsetenv WAYLAND_DISPLAY
+  --unshare-all
+  --share-net
+)
+bwrap ${box[@]} "$@"
