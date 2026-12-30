@@ -8,7 +8,7 @@ tags: ["Thoughts", "Agents"]
 
 By Clankers I mean Claude Code, Local AI, or in general working with AI in development.
 
-This very blog post you're reading was written using the flow I'm about to describe, on branch `rs-1`. (Link will be added when this branch is pushed to remote.)
+This very blog post you're reading was written using the flow I'm about to describe. It was added in [commit 9da1955](https://github.com/saipr0/retrospective/commit/9da1955), which also contains the backlog task it was built with. The flow setup (sandboxed scripts and task tracking) lives in earlier commits [3118be7](https://github.com/saipr0/retrospective/commit/3118be7) and [fe5d2a1](https://github.com/saipr0/retrospective/commit/fe5d2a1).
 
 ## The Idea
 
