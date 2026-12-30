@@ -566,6 +566,11 @@ h3, h3 a {
   margin-bottom: var(--space-4);
 }
 
+.post-body ul,
+.post-body ol {
+  margin: var(--space-4) 0;
+}
+
 .post-body blockquote {
   border-left: 4px solid var(--border-color);
   padding-left: var(--space-4);
