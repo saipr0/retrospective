@@ -5,13 +5,13 @@ box=(
   --proc /proc
   --tmpfs /run
   --tmpfs /tmp
+  --bind-try /run/user/$(id -u)/${WAYLAND_DISPLAY:-none} /run/user/$(id -u)/${WAYLAND_DISPLAY:-none}
   --bind home ~
   --bind . $PWD
   --bind-try ~/.agents ~/.agents
   --bind-try ~/.pi ~/.pi
   --bind-try ~/.config/opencode ~/.config/opencode
   --unsetenv DISPLAY
-  --unsetenv WAYLAND_DISPLAY
   --unshare-all
   --share-net
 )
