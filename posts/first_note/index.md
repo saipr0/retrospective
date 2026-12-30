@@ -2,7 +2,7 @@
 title: "First Note"
 description: "What is even happening? retro-spective? blogs? journals? notes? what is this? This note is to answer my own questions about what I am doing here."
 publishDate: "2023 • 06"
-tags: ["thoughts"]
+tags: ["Thoughts"]
 ---
 
 ## Inspiration

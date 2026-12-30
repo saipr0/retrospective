@@ -1,5 +1,5 @@
 {
-  "totalBytes": 1562413,
+  "totalBytes": 1566849,
   "assets": [
     {
       "url": "content/about.md",
@@ -51,7 +51,7 @@
     },
     {
       "url": "js/data/posts.json",
-      "size": 46196
+      "size": 50632
     },
     {
       "url": "posts/first_note/retro-spec.gif",
